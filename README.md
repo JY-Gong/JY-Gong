@@ -47,6 +47,14 @@ A Java Swing desktop application supporting customer management, service appoint
 ### 3. Airline Reservation Database System
 A database management project using Microsoft SQL Server and T-SQL for airline reservation operations.
 
+### 4. Campus Event Management App
+A collaborative mobile application developed using Flutter and Dart to improve campus event management.
+
+- Developed collaboratively as a university group project.
+- Used Firebase Authentication and Cloud Firestore.
+- Worked on event management, registration and related application features.
+- Contributed to the project through GitHub commits.
+
 ## Connect With Me
 
 - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/jac-yik-gong-171812427/)
